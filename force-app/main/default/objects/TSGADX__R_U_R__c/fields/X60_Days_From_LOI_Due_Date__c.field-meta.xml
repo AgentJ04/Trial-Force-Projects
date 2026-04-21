@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>X60_Days_From_LOI_Due_Date__c</fullName>
+    <description>Checkbox set to TRUE if it is 60 days from Today to the LOI Due Date</description>
+    <formula>TODAY() + 60 =  TSGADX__LOI_Due_Date__c</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>60 Days From LOI Due Date</label>
+    <trackHistory>false</trackHistory>
+    <trackTrending>false</trackTrending>
+    <type>Checkbox</type>
+</CustomField>

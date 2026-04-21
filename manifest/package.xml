@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>TSGADX__R_U_R__c.X30_Days_From_LOI_Due_Date__c</members>
+        <members>TSGADX__R_U_R__c.X30_Days_From_Stored_Return_Due_Date__c</members>
+        <members>TSGADX__R_U_R__c.X60_Days_From_LOI_Due_Date__c</members>
+        <members>TSGADX__R_U_R__c.X60_Days_From_Stored_Return_Due_Date__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>RUR_Due_Date_Email_Flow</members>
+        <name>Flow</name>
+    </types>
+    <types>
+        <members>RUR_Due_Date_Email_PS</members>
+        <name>PermissionSet</name>
+    </types>
+    <version>65.0</version>
+</Package>
